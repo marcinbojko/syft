@@ -1,9 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop';
 
 $packageName        = 'syft'
-$version            = '1.57.2'
+$version            = '1.58.0'
 $url64              = "https://github.com/anchore/syft/releases/download/v"+$version+"/syft_"+$version+"_windows_amd64.zip"
-$checksum64         = '0a10e03ffd124c304fd7e7491262dba2e5f68eb12378b106d7525146675b2e3a'
+$checksum64         = 'ded1dc54ffa38b527ec49d075ae3725ed1b772582c0388a848cfdaebbae73d5f'
 $toolsDir           = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $packageArgs = @{
